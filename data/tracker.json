@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:05:54.954Z",
+  "updated": "2026-12-19T11:58:45.287Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2183,7 +2183,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 104,
+        "stars": 105,
         "forks": 14,
         "openIssues": 2,
         "createdAt": "2026-11-19T20:32:01Z",
@@ -2242,7 +2242,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-19T00:52:39Z",
+        "pushedAt": "2026-12-19T09:37:10Z",
         "commits7d": 14,
         "archived": false,
         "missing": false,
@@ -2250,7 +2250,7 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "1fdcc7ae0212f310101765d304283dff0e7932f603b242ed7e8e5c9ce0f8644b",
+      "readmeSha": "742d9b084bfad41ec309a8fe587db6cb9da1311a0fc32ea2d992f14d42a29b9f",
       "claims": [
         {
           "milestone": "playable",
@@ -2403,7 +2403,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 61,
+        "stars": 62,
         "forks": 5,
         "openIssues": 3,
         "createdAt": "2026-11-21T16:49:38Z",
@@ -2731,7 +2731,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
         "pushedAt": "2026-12-12T08:46:40Z",
-        "commits7d": 16,
+        "commits7d": 0,
         "archived": false,
         "missing": false
       },
@@ -3165,8 +3165,8 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 205,
-        "pushedAt": "2026-12-19T03:41:44Z"
+        "stars": 207,
+        "pushedAt": "2026-12-19T10:02:47Z"
       }
     },
     {
@@ -3237,7 +3237,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1260,
+        "stars": 1262,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -3520,7 +3520,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 54,
+      "stars": 55,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -12055,6 +12055,55 @@
       "pushedAt": "2026-12-19T01:55:26Z"
     },
     {
+      "repo": "skoza5991/spark",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T09:27:30Z"
+    },
+    {
+      "repo": "shenfanfan212/LARP-Xbox-Trigger",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T09:22:26Z"
+    },
+    {
+      "repo": "littlescray/GTA-6-PC-RELEASE-PORT-2026",
+      "reason": "thin (substance 1)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T09:27:08Z"
+    },
+    {
+      "repo": "Dgiego38/gta6-ios-port",
+      "reason": "thin (substance 20)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T11:58:19Z"
+    },
+    {
+      "repo": "truezardfadilah/GTA6-PC-PORT",
+      "reason": "thin (substance 25)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T08:58:41Z"
+    },
+    {
+      "repo": "sdli1995/dlssg_for_sm86",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-06T23:53:52Z"
+    },
+    {
+      "repo": "KG2G/ghostsquad-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T03:38:17Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12063,6 +12112,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-19",
+      "kind": "new",
+      "text": "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 40)."
+    },
     {
       "date": "2026-12-19",
       "kind": "new",
@@ -12171,7 +12225,17 @@
     {
       "date": "2026-12-19",
       "kind": "new",
+      "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "new",
       "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 84)."
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "new",
+      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 98)."
     },
     {
       "date": "2026-12-19",
@@ -12182,11 +12246,6 @@
       "date": "2026-12-19",
       "kind": "new",
       "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "new",
-      "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
     },
     {
       "date": "2026-12-19",
@@ -12227,11 +12286,6 @@
       "date": "2026-12-19",
       "kind": "new",
       "text": "Scout spotted hexcess/hexcess.github.io (possible effort, substance 63)."
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "new",
-      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 98)."
     },
     {
       "date": "2026-12-19",
@@ -12281,6 +12335,11 @@
     {
       "date": "2026-12-19",
       "kind": "new",
+      "text": "Scout spotted kyzarlua/belvedere (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "new",
       "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
     },
     {
@@ -12307,11 +12366,6 @@
       "date": "2026-12-19",
       "kind": "new",
       "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "new",
-      "text": "Scout spotted kyzarlua/belvedere (possible effort, substance 90)."
     },
     {
       "date": "2026-12-19",
@@ -12397,11 +12451,6 @@
       "date": "2026-12-19",
       "kind": "new",
       "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 68)."
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "new",
-      "text": "Scout spotted larp-more-better/larp-more-better (possible effort, substance 64)."
     },
     {
       "date": "2026-12-19",
@@ -12737,12 +12786,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-19T05:05:54.954Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 187 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-19T05:05:54.954Z",
+    "lastRun": "2026-12-19T11:58:45.287Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 187 new candidates, 0 flagged, 3 errors.",
+    "lastDmcaCheck": "2026-12-19T11:58:45.287Z",
     "lastEditorRun": "2026-11-25T19:48:37.000Z"
   },
   "headlines": [
+    {
+      "title": "Fans used AI coding tools to get a leaked GTA VI build running on PC",
+      "outlet": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVVGakxuUDdtUFpPcjdHMUVzWEE1WnhQcElleU9LU0lPQWN6MWYtTzdnVGNHd0RCQ3FxU3RBdUZUN1ktbVNsS09vckFYaUxoVUluaEZPNkU3Q0RLOUFHRUJKQnJfZWprakhudlpVMWZiQ3J0X1I0dk9oYUhQZVQ3YjEtUnplUnptc3VFSjhIbFlSMnc?oc=5",
+      "date": "2026-12-19T11:11:16.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjNZMFFLRVJmTjN3NmhkMlNzNEpuSmViRHRZbG11RnY3NGJGbVJ1LWlpS2Z6YmhyRHc4RFZWdEc3MmVTMmZhSFBzWHBITWp4YzdIWDFFTFV5NEVoUFVBTHRQcDlJZmNlVnAxY2RNVWdaZUhkOENud1RyUnV1VEhEaGQ5MVVraHhUc3dfVExhYjdvZ0VHSEE2WjFfSEZuMmZ4UVJfbzFJTjI2T19SZk1TSGRSX01ORE5rN25OaVN0SnFMQQ?oc=5",
+      "date": "2026-12-19T06:03:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI PC Ports Split: 2 Branches, 0 Rockstar Approvals",
       "outlet": "shattered.io",
@@ -12937,20 +13000,6 @@
       "outlet": "VideoCardz.com",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXlWWGZQYlBWeWRQcXU1bnBLM2JPNGlqY1lMT1JPS09uWG1wVjl1bmFCbEZsUF9GdlJNNkVpT0VfUVM4a0FMdWwyOV9obFBPZkRXMjBobklfdEVMS0V0UW90LWhyVFJQYkx4NkViTUhaakxKWkp0a0tuTFU2UDNoZW1fZ0cwc1FxNWZLMUlLUzJhLXBFWTNv?oc=5",
       "date": "2026-12-17T16:32:36.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 unofficial PC port gets a new update claiming up to 13% better performance and 92% fewer stutters",
-      "outlet": "PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEg0WjFybmdCSEp0emFsVGpsUDJ0V1Y5NDlodEptVDdwU3huclpCTnpHc0w2RmE5Umo1SEVhbVN2bFlaV2pFTTFWSVhjM1JHSlFfZ292emp2blNJeGlsaGFRcWpWUWE3c2ZtYUp0bjNBekNWNXpQVU8xSkpURVZZVWhlcUpYM215WjdNTHZBZGRYUExUSkc5QjB6dmQ5YXFCd1p4UTY0U29laGNzbHBFc2U5TklpblhCWldzR1RIZjRicnoxZUJiVE5FTQ?oc=5",
-      "date": "2026-12-17T16:27:25.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online release window reportedly revealed, and fans could be waiting months",
-      "outlet": "PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDB5SjFuSHhIYWM0Q2N4M0pnWEZyeXRpX3NZRkZRZHFMcU42TE9KbnpPOXpyWHFjaG5rT0s5Wks1VjU2dE5ycGxiYlhpbTRKRGhKYVpLTFlkdWJEb2NfYVoyWkxMdkVkVENSb2ltY1ZndC1yc3VORnVQWFVVOFJ2MXIzdndoSlZ4WGtfQnFrWHBaRklBVjJqbHRfS00zRHNaeXRaLU9YRThMZVpMYUUw?oc=5",
-      "date": "2026-12-17T15:55:25.000Z",
       "via": "Google News"
     }
   ],
